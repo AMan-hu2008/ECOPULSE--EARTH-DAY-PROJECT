@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoPulse Prototype</title>
+  
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS V4 -->
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- React & ReactDOM -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+
+  <!-- React Router DOM Requirements (Remix Router + React Router + React Router DOM) -->
+  <script src="https://unpkg.com/@remix-run/router@1.16.1/dist/router.umd.min.js"></script>
+  <script src="https://unpkg.com/react-router@6.23.1/dist/umd/react-router.development.js"></script>
+  <script src="https://unpkg.com/react-router-dom@6.23.1/dist/umd/react-router-dom.development.js"></script>
+
+  <!-- Babel Standalone -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- EXIF Reader for AI Simulation -->
+  <script src="https://unpkg.com/exifr/dist/lite.umd.js"></script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen">
+  <div id="root"></div>
+
+  <!-- Mocked Supabase Backend (Standard JS) -->
+  <script src="mockSupabase.js"></script>
+
+  <!-- React App (Processed via Babel) -->
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
